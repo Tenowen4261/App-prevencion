@@ -1,0 +1,32 @@
+version: "3.1"
+
+rules:
+- rule: responder saludo
+  steps:
+    - intent: saludo
+    - action: utter_saludo
+
+- rule: responder despedida
+  steps:
+    - intent: despedida
+    - action: utter_despedida
+
+- rule: responder ayuda
+  steps:
+    - intent: ayuda
+    - action: utter_ayuda
+
+- rule: info telegram
+  steps:
+    - intent: info_telegram
+    - action: utter_info_telegram
+
+- rule: info app
+  steps:
+    - intent: info_app
+    - action: utter_info_app
+
+- rule: info reporte
+  steps:
+    - intent: info_reporte
+    - action: utter_info_reporte

@@ -1,0 +1,56 @@
+version: "3.1"
+
+nlu:
+- intent: saludo
+  examples: |
+    - hola
+    - buenos días
+    - buenas tardes
+    - buenas noches
+    - hey
+    - qué tal
+
+- intent: despedida
+  examples: |
+    - adiós
+    - chao
+    - hasta luego
+    - nos vemos
+    - bye
+    - me voy
+
+- intent: ayuda
+  examples: |
+    - necesito ayuda
+    - qué puedo hacer
+    - cómo funciona esto
+    - dame opciones
+    - qué sabes hacer
+    - menú
+
+- intent: info_telegram
+  examples: |
+    - quiero información del canal de telegram
+    - dime del telegram
+    - cómo es el telegram
+    - enlace del telegram
+    - canal de alertas
+    - dónde está el canal
+
+- intent: info_app
+  examples: |
+    - cómo funciona la app
+    - dime sobre la aplicación
+    - cómo sirve la app
+    - qué hace la aplicación
+    - cuéntame de la app
+    - para qué es la app
+
+- intent: info_reporte
+  examples: |
+    - cómo hago un reporte
+    - quiero reportar un riesgo
+    - cómo puedo hacer un reporte
+    - dime cómo reportar
+    - qué pasos hay para reportar
+    - cómo informo un riesgo

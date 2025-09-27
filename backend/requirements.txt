@@ -1,0 +1,21 @@
+fastapi
+sqlalchemy
+psycopg2-binary
+uvicorn[standard]
+python-socketio
+websockets
+spacy
+es_core_news_sm @ https://github.com/explosion/spacy-models/releases/download/es_core_news_sm-3.7.0/es_core_news_sm-3.7.0-py3-none-any.whl
+alembic
+pydantic
+python-dotenv
+joblib
+pandas
+scikit-learn
+python-multipart
+geopy
+python-jose[cryptography]
+bcrypt==4.0.1
+passlib[bcrypt]
+email-validator
+

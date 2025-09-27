@@ -1,0 +1,35 @@
+version: "3.1"
+
+recipe: default.v1
+
+language: es
+
+pipeline:
+# 1. Pipeline de NLU simplificado (basado en la recomendación anterior)
+- name: WhitespaceTokenizer
+- name: CountVectorsFeaturizer
+- name: CountVectorsFeaturizer
+  analyzer: char_wb
+  min_ngram: 1
+  max_ngram: 4
+- name: DIETClassifier
+  epochs: 100
+  constrain_similarities: true
+- name: ResponseSelector
+  epochs: 100
+- name: EntitySynonymMapper
+
+
+policies:
+- name: MemoizationPolicy
+- name: RulePolicy # <--- Aquí se configuran los umbrales de Fallback
+  core_fallback_threshold: 0.3 # Umbral para la confianza de las *acciones* (Core fallback)
+  core_fallback_action_name: "action_default_fallback" # Acción a ejecutar si cae por debajo del umbral Core
+  nlu_fallback_threshold: 0.3  # Umbral para la confianza de la *intención* (NLU fallback)
+  nlu_fallback_action_name: "action_default_fallback" # Acción a ejecutar si cae por debajo del umbral NLU
+  
+- name: TEDPolicy
+  max_history: 5
+  epochs: 50
+  
+assistant_id: 20250925-044117-tough-bone

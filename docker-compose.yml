@@ -1,0 +1,54 @@
+version: "3.9"
+
+services:
+  db:
+    image: postgres:15
+    environment:
+      POSTGRES_USER: postgres
+      POSTGRES_PASSWORD: postgres
+      POSTGRES_DB: reportesdb
+    volumes:
+      - postgres_data:/var/lib/postgresql/data
+      - ./init.sql:/docker-entrypoint-initdb.d/init.sql
+    ports:
+      - "5432:5432"
+
+  backend:
+    build:
+      context: ./backend
+      dockerfile: Dockerfile
+    depends_on:
+      - db
+    environment:
+      MODEL_PATH_ENV: /app/ai_module/models/model.joblib
+      DATABASE_URL: postgresql://postgres:postgres@db:5432/reportesdb
+    ports:
+      - "8000:8000"
+    volumes:
+      - ./backend/ai_module:/app/ai_module
+      - ./backend/app:/app/app
+      - ./backend/app/uploads:/app/uploads
+    command: >
+      sh -c "until nc -z db 5432; do echo '⏳ Esperando a la base de datos...'; sleep 2; done; uvicorn app.main:app --host 0.0.0.0 --port 8000 --reload"
+
+
+  frontend:
+    build:
+      context: ./frontend
+      dockerfile: Dockerfile
+    ports:
+      - "8080:80"
+
+  chatbot:
+    build:
+      context: ./chatbot
+      dockerfile: Dockerfile
+    # ❌ ELIMINAMOS EL VOLUMEN que estaba interfiriendo.
+    # El Dockerfile ahora copia y entrena los archivos de data.
+    ports:
+      - "5005:5005"
+    # ❌ ELIMINAMOS EL BLOQUE 'command'. 
+    # El comando ahora se toma directamente del Dockerfile (CMD ["rasa", "run", ...])
+
+volumes:
+  postgres_data:

@@ -1,0 +1,5 @@
+id,fecha,latitud,longitud,tipo_riesgo,descripcion
+1,2025-08-10,4.60971,-74.08175,inundacion,"Reporte de inundación en barrio X"
+2,2025-08-11,4.61527,-74.07055,robo,"Robo reportado cerca a parque Y"
+3,2025-08-12,4.62000,-74.07500,accidente,"Accidente de tránsito en avenida Z"
+4,2025-08-12,4.61234,-74.08012,incendio,"Incendio en edificio comercial"

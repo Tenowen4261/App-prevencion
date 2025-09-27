@@ -1,0 +1,30 @@
+version: "3.1"
+
+intents:
+  - saludo
+  - despedida
+  - ayuda
+  - info_telegram
+  - info_app
+  - info_reporte
+
+responses:
+  utter_saludo:
+    - text: "¡Hola! 👋 Soy tu asistente de prevención de riesgos. Elige una opción:\n1️⃣ Información del canal de Telegram\n2️⃣ Cómo funciona nuestra app\n3️⃣ Cómo realizar un reporte"
+
+  utter_despedida:
+    - text: "¡Hasta pronto! 🚀 Recuerda que siempre puedes volver para resolver dudas."
+
+  utter_ayuda:
+    - text: "Puedes preguntarme:\n1️⃣ Información del canal de Telegram\n2️⃣ Cómo funciona nuestra app\n3️⃣ Cómo realizar un reporte"
+
+  utter_info_telegram:
+    - text: "Nuestro canal de Telegram 📲 es el espacio donde recibirás alertas en tiempo real y consejos de seguridad. (https://t.me/appprevencion)."
+
+  utter_info_app:
+    - text: "Nuestra app funciona mostrando un mapa 🗺️ con reportes ciudadanos en tiempo real, alertas y recomendaciones de seguridad. Así puedes prevenir riesgos en tu zona."
+
+  utter_info_reporte:
+    - text: "Para realizar un reporte 🚨 solo debes abrir la app, dar clic en el mapa en la ubicación del riesgo y completar un formulario sencillo con el tipo de riesgo."
+
+actions: []

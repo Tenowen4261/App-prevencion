@@ -1,0 +1,20 @@
+[
+  {
+    "tag_name": "entity",
+    "ids_to_tags": {
+      "1": "B-risk_type",
+      "2": "I-risk_type",
+      "3": "L-risk_type",
+      "4": "U-risk_type",
+      "0": "O"
+    },
+    "tags_to_ids": {
+      "B-risk_type": 1,
+      "I-risk_type": 2,
+      "L-risk_type": 3,
+      "U-risk_type": 4,
+      "O": 0
+    },
+    "num_tags": 5
+  }
+]

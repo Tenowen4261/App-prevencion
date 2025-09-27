@@ -1,0 +1,114 @@
+# ================================
+# IGNORAR ARCHIVOS DE FRONTEND
+# ================================
+
+# Dependencias instaladas por npm/yarn/pnpm
+**/node_modules/
+
+# Cachés de herramientas de bundling/build
+**/.parcel-cache/
+**/.turbo/
+**/.vite/
+
+# Directorios de salida de builds (React, Vite, etc.)
+**/dist/
+**/build/
+
+# Archivos de reporte y logs comunes en frontend
+**/coverage/
+**/npm-debug.log*
+**/yarn-debug.log*
+**/yarn-error.log*
+**/pnpm-debug.log*
+
+# Archivos de bloqueo de dependencias (opcionales, se pueden controlar en equipo)
+**/package-lock.json
+**/yarn.lock
+**/pnpm-lock.yaml
+
+# ================================
+# IGNORAR ARCHIVOS DE BACKEND / PYTHON / IA
+# ================================
+
+# Cachés de Python y archivos compilados
+__pycache__/
+*.py[cod]
+
+# Paquetes y metadata de instalación
+*.egg
+*.egg-info/
+
+# Modelos de IA (PyTorch, TensorFlow, etc.)
+*.pkl
+*.h5
+*.hdf5
+*.pt
+*.pth
+*.onnx
+*.tflite
+*.joblib
+
+# Archivos de log, temporales y bases de datos locales
+*.log
+*.tmp
+*.db
+*.sqlite3
+
+# Entornos virtuales
+.venv/
+venv/
+env/
+ENV/
+
+# Variables de entorno (NO subir .env con credenciales)
+.env
+
+# Archivos temporales de notebooks
+*.ipynb_checkpoints/
+
+# Configuración de Celery y tests
+celerybeat-schedule
+.coverage
+.tox/
+.mypy_cache/
+pytest_cache/
+.pytest_cache/
+
+# ================================
+# ARCHIVOS GENERADOS POR EDITORES / IDEs
+# ================================
+
+# VS Code
+.vscode/
+
+# JetBrains (PyCharm, WebStorm, etc.)
+.idea/
+
+# Archivos temporales de editores
+*.swp
+
+# ================================
+# ARCHIVOS DEL SISTEMA OPERATIVO
+# ================================
+
+# macOS
+.DS_Store
+
+# Windows
+Thumbs.db
+ehthumbs.db
+desktop.ini
+
+# ================================
+# ARCHIVOS TEMPORALES / BACKUP / OTROS
+# ================================
+
+*.orig
+*.rej
+*.bak
+*.old
+*.tmp
+*.log
+*.cache/
+*.out
+*.pid

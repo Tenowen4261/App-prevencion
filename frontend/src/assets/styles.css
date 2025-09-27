@@ -1,0 +1,46 @@
+:root {
+  --color-primary: #1A5B93;
+  --color-secondary: #5CA08E;
+  --color-danger: #E74C3C;
+  --color-light: #F8F9FA;
+  --color-dark: #2C3E50;
+  --radius: 12px;
+  --shadow: 0 4px 12px rgba(0,0,0,0.1);
+}
+
+.card {
+  background: white;
+  border-radius: var(--radius);
+  padding: 20px;
+  box-shadow: var(--shadow);
+  margin-bottom: 20px;
+}
+
+.btn {
+  display: inline-block;
+  padding: 10px 16px;
+  border: none;
+  border-radius: var(--radius);
+  font-weight: 600;
+  cursor: pointer;
+  transition: all 0.2s ease-in-out;
+}
+
+.btn-primary { background: var(--color-primary); color: white; }
+.btn-secondary { background: var(--color-secondary); color: white; }
+.btn-danger { background: var(--color-danger); color: white; }
+.btn:hover { transform: translateY(-2px); box-shadow: var(--shadow); }
+
+.table {
+  width: 100%;
+  border-collapse: collapse;
+}
+.table th, .table td {
+  padding: 12px;
+  border-bottom: 1px solid #ddd;
+  text-align: left;
+}
+.table th {
+  background: var(--color-primary);
+  color: white;
+}
